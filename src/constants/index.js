@@ -7,7 +7,9 @@ export const products = [
     category: "Personal Care",
     type: "Oral Care", // <--- Specific Label
     price: "350",
-    image: "https://images.unsplash.com/photo-1607613009820-a29f7bb6dc32?q=80&w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?q=80&w=800&auto=format&fit=crop",
+
+    // image: "https://images.unsplash.com/photo-1607613009820-a29f7bb6dc32?q=80&w=800&auto=format&fit=crop",
     description: "Eco-friendly bamboo toothbrush with soft charcoal-infused bristles.",
   },
   {
